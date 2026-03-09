@@ -1,4 +1,4 @@
-const API_BASE = 'https://react-ts-server-eihg.onrender.com/';
+const API_BASE = 'https://react-ts-server-eihg.onrender.com';
 
 export type UserRole = 'admin' | 'agent';
 
